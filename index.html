@@ -1,1 +1,101 @@
-#Hello World!
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ilya Shilov | Mechatronics Engineer</title>
+  <meta name="description" content="Portfolio of Ilya Shilov, Mechatronics Engineering (Honours) graduate. PCB design, embedded systems, CAD and 3D printing.">
+  <style>
+    :root {
+      --bg: #ffffff; --text: #1f2937; --muted: #5b6472;
+      --card: #f3f4f6; --line: #d9dce1; --accent: #2563eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111827; --text: #e5e7eb; --muted: #9aa3b2;
+        --card: #1c2535; --line: #2f3a4d; --accent: #60a5fa;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      line-height: 1.6;
+    }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 0 20px; }
+    header { padding: 56px 0 24px; }
+    h1 { font-size: 2.4rem; margin: 0 0 4px; }
+    .tagline { color: var(--muted); font-size: 1.15rem; margin: 0 0 20px; }
+    .photo { width: 140px; height: 140px; border-radius: 50%; object-fit: cover; margin-bottom: 16px; }
+    h2 { font-size: 1.4rem; margin: 40px 0 14px; border-bottom: 1px solid var(--line); padding-bottom: 6px; }
+    a { color: var(--accent); }
+    .buttons a {
+      display: inline-block; margin: 6px 10px 6px 0; padding: 9px 16px;
+      border: 1px solid var(--accent); border-radius: 6px; text-decoration: none;
+    }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; }
+    .card {
+      display: block; background: var(--card); border: 1px solid var(--line);
+      border-radius: 8px; padding: 16px; text-decoration: none; color: var(--text);
+    }
+    .card:hover { border-color: var(--accent); }
+    .card h3 { margin: 0 0 6px; font-size: 1.05rem; }
+    .card p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+    footer { margin: 48px 0 32px; color: var(--muted); font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+
+    <header>
+      <!-- Photo is optional. Upload a picture to images/profile.jpg, then remove the arrows around the next line. -->
+      <!-- <img class="photo" src="images/profile.jpg" alt="Ilya Shilov"> -->
+      <h1>Ilya Shilov</h1>
+      <p class="tagline">Mechatronics Engineer (Honours) | Electronics, Embedded Systems and CAD</p>
+      <div class="buttons">
+        <a href="files/ilya-shilov-cv.pdf">Download my CV</a>
+        <a href="files/ilya-shilov-3d-printing-portfolio.pdf">3D printing portfolio (PDF)</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>About me</h2>
+      <p>I'm a mechatronics engineering graduate from Auckland University of Technology, based on the Sunshine Coast. I enjoy building things from scratch, finding out why they don't work, and fixing them. My work covers PCB design, embedded firmware, CAD and 3D printing, and I'm looking for a hands-on engineering role where I can keep learning.</p>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <div class="grid">
+        <a class="card" href="projects/emg-board.html">
+          <h3>EMG Acquisition PCB</h3>
+          <p>A paid client project. A two-channel analog EMG amplifier, with the V1 noise fixed in V2.</p>
+        </a>
+        <a class="card" href="projects/cad-3d-printing.html">
+          <h3>CAD and 3D Printing</h3>
+          <p>Parts designed in Onshape and printed in PLA and ABS, with what each failed print taught me.</p>
+        </a>
+        <a class="card" href="projects/line-following-robot.html">
+          <h3>Line-Following Robot PCB</h3>
+          <p>A compact control board designed, built and programmed in C. Top 5 in the class competition.</p>
+        </a>
+        <a class="card" href="projects/lab-board.html">
+          <h3>Lab Board GUI and Firmware</h3>
+          <p>C++ firmware plus a C# program that logs live readings to a database.</p>
+        </a>
+        <a class="card" href="projects/matlab-tools.html">
+          <h3>MATLAB Analysis Tools</h3>
+          <p>Truss and frame analysis, and 3D surface rendering, built with a small team.</p>
+        </a>
+      </div>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:ilyshilovo.o@gmail.com">ilyshilovo.o@gmail.com</a><br>
+      LinkedIn: <a href="https://linkedin.com/in/ilya-shilov-7b5451276">linkedin.com/in/ilya-shilov-7b5451276</a></p>
+    </section>
+
+    <footer>&copy; Ilya Shilov</footer>
+  </div>
+</body>
+</html>
