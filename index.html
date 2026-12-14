@@ -7,11 +7,13 @@
   <meta name="description" content="Portfolio of Ilya Shilov, Mechatronics Engineering (Honours) graduate. PCB design, embedded systems, CAD and 3D printing.">
   <style>
     :root {
+      --feature-bg: #e8f0fe;
       --bg: #ffffff; --text: #1f2937; --muted: #5b6472;
       --card: #f3f4f6; --line: #d9dce1; --accent: #2563eb;
     }
     @media (prefers-color-scheme: dark) {
       :root {
+        --feature-bg: #1b2a45;
         --bg: #111827; --text: #e5e7eb; --muted: #9aa3b2;
         --card: #1c2535; --line: #2f3a4d; --accent: #60a5fa;
       }
@@ -41,6 +43,11 @@
     .card:hover { border-color: var(--accent); }
     .card h3 { margin: 0 0 6px; font-size: 1.05rem; }
     .card p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+    .card.featured { border: 2px solid var(--accent); background: var(--feature-bg); }
+    .card.featured h3 { color: var(--accent); font-size: 1.15rem; }
+    .card.minor { background: transparent; border: 1px dashed var(--line); }
+    .card.minor h3 { font-size: 1rem; }
+    .card.minor p { font-size: 0.9rem; }
     footer { margin: 48px 0 32px; color: var(--muted); font-size: 0.9rem; }
   </style>
 </head>
@@ -65,7 +72,7 @@
     <section>
       <h2>Projects</h2>
       <div class="grid">
-        <a class="card" href="projects/emg-board.html">
+        <a class="card featured" href="projects/emg-board.html">
           <h3>EMG Acquisition PCB</h3>
           <p>A paid client project. A two-channel analog EMG amplifier, with the V1 noise fixed in V2.</p>
         </a>
@@ -77,7 +84,7 @@
           <h3>Line-Following Robot PCB</h3>
           <p>A compact control board designed, built and programmed in C. Top 5 in the class competition.</p>
         </a>
-        <a class="card" href="projects/lab-board.html">
+        <a class="card minor" href="projects/lab-board.html">
           <h3>Lab Board GUI and Firmware</h3>
           <p>C++ firmware plus a C# program that logs live readings to a database.</p>
         </a>
