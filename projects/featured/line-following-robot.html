@@ -1,1 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EMG Acquisition PCB | Ilya Shilov</title>
+  <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="back" href="../../index.html">&larr; Back to all projects</a>
+      <h1>EMG Acquisition PCB</h1>
+      <p class="summary">A two channel analog EMG amplifier built for a NZ prosthetics and orthotics company, with a noise problem found in V1 and fixed in V2.</p>
+    </header>
 
+    <div class="facts">
+      <p><strong>Team:</strong> Ilya Shilov, Layne Blackwood, Francois Du Plassis</p>
+      <p><strong>Type:</strong> Client project (final year university project)</p>
+      <p><strong>My role:</strong> EMG acquisition and amplification circuit design (PCB)</p>
+      <p><strong>Tools:</strong> Altium Designer, oscilloscope, function generator, multimeter</p>
+      <p><strong>Result:</strong> Bill of materials under $20, peak power draw under 0.3 Wh</p>
+    </div>
+
+    <!-- CHECK BEFORE PUBLISHING: make sure you are allowed to show this client project and its schematics publicly. -->
+
+    <h2>The brief</h2>
+    <p>The client requested me and two other university students, to research and prototype an affordable EMG driven elbow. It was to be affordable to find the limitations of making one and what it costs to research and regulate.</p>
+
+    <h2>What I built</h2>
+    <p>I designed and built a dual-channel analog EMG acquisition and amplification circuit from scratch in Altium Designer, including filtering and adjustable gain stages.<br>
+      The circuit was designed to read muscle activation from two groups of muscle which are biceps and triceps for redundancy but it was capable to produce a reliable signal for the prosthetic with a single channel.<br>
+      The circuit ened up only requiering 0.3W to run at peak use and was able to read signal as low as 15mV. It was limited to only reading the signal between 100Hz and 400Hz, this was selected to read the strongest signals and to eliminate most of the noise that gets captured through electrical signal of skin movement.</p>
+    <div class="gallery">
+      <figure><img src="images/emg/emg-board-v1.jpg" alt="EMG board V1" width="600"><figcaption>V1 Final Board Post Modifications</figcaption></figure>
+      <figure><img src="images/emg/emg-board-v1-signal.jpg" alt="EMG board V1 signal" width="600"><figcaption>Testing Signal of V1 Modified</figcaption></figure>
+    </div>
+      
+    <h2>What went wrong, and how I fixed it</h2>
+    <p>Testing the first version showed mains interference and noise in the signal. <br>
+      The signal would consistantly show normaly for a short period of time, but a short period of time would pass and the amplifier would clip uncontrolably. After checking every part of the circuit came to be that the high pass filters was getting overloaded. This was resolved by giving that charge somewhere else to go but to overload the filter.<br>
+      The signal was cleaner and easier to read but still had a few peaks that showed that the signal wasnt always reliable. In V2 a layer of solid copper was added underneath the aplifier and the filter circuit to negate some of the inteferance.</p>
+    <p>In the end in V2 the resistor responsible for high pass was plit into two resistors with a shortcut for the extra charge to the GRD and a layer of copper was added under the main amp and filter circuit to negate most inteferance that wasnt covered by the filters and reference.<p>
+    <div class="gallery">
+      <figure><img src="images/emg/emg-board-v1.PNG" alt="EMG board V1" width="600"><figcaption>V1 Schematic</figcaption></figure>
+      <figure><img src="images/emg/emg-board-v2.PNG" alt="EMG board V2" width="600"><figcaption>V2 Schematic</figcaption></figure>
+    </div>
+
+    <h2>What I learned</h2>
+    <p>One of the main things i had to learn is signal manipulation with filters and finding an amp that can do some of the filtering themself not a lot but it made the signal more reliable.<br>
+      I also ended up lerning how to make an analog circuit and what ticks it off and what can intefer with the signal.</p>
+
+    <footer>&copy; Ilya Shilov</footer>
+  </div>
+</body>
+</html>
