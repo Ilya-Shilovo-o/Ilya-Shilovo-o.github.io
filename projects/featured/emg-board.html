@@ -15,7 +15,9 @@
     </header>
 
     <div class="facts">
-      <p><strong>Type:</strong> Client project (final year project)</p>
+      <p><strong>Team:</strong> Ilya Shilov, Layne Blackwood, Francois Du Plassis</p>
+      <p><strong>Type:</strong> Client project (final year university project)</p>
+      <p><strong>My role:</strong> EMG acquisition and amplification circuit design (PCB)</p>
       <p><strong>Tools:</strong> Altium Designer, oscilloscope, function generator, multimeter</p>
       <p><strong>Result:</strong> Bill of materials under $20, peak power draw under 0.3 Wh</p>
     </div>
@@ -26,21 +28,29 @@
     <p>The client requested me and two other university students, to research and prototype an affordable EMG driven elbow. It was to be affordable to find the limitations of making one and what it costs to research and regulate.</p>
 
     <h2>What I built</h2>
-    <p>I designed a two-channel analog EMG acquisition and amplification circuit from scratch in Altium Designer, including filtering and adjustable gain stages. [Add 1-2 sentences on how it works or how you chose the design.]</p>
+    <p>I designed and built a dual-channel analog EMG acquisition and amplification circuit from scratch in Altium Designer, including filtering and adjustable gain stages.<br>
+      The circuit was designed to read muscle activation from two groups of muscle which are biceps and triceps for redundancy but it was capable to produce a reliable signal for the prosthetic with a single channel.<br>
+      The circuit ened up only requiering 0.3W to run at peak use and was able to read signal as low as 15mV. It was limited to only reading the signal between 100Hz and 400Hz, this was selected to read the strongest signals and to eliminate most of the noise that gets captured through electrical signal of skin movement.</p>
     <figure>
-      <img src="../images/emg-board-v2.jpg" alt="[describe the photo, for example: EMG board V2 on the bench]">
-      <figcaption>[Caption: for example, the V2 board]</figcaption>
+      <img src="../images/emg/emg-board-v1.jpg">
+      <figcaption>[Caption: V1 Final Board Post Modifications]</figcaption>
+      <img src="../images/emg/emg-board-v1-signal.jpg">
+      <figcaption>[Caption: Testing Signal]</figcaption>
     </figure>
 
     <h2>What went wrong, and how I fixed it</h2>
-    <p>Testing the first version showed mains interference and noise in the signal. [Explain in your own words how you worked out where it came from, and what you changed in V2. Mention the help from experienced analog circuit technicians if you like.] I released a revised V2 board that addressed it.</p>
+    <p>Testing the first version showed mains interference and noise in the signal. <br>
+      The signal would consistantly show normaly for a short period of time, but a short period of time would pass and the amplifier would clip uncontrolably. After checking every part of the circuit came to be that the high pass filters was getting overloaded. This was resolved by giving that charge somewhere else to go but to overload the filter.<br>
+      The signal was cleaner and easier to read but still had a few peaks that showed that the signal wasnt always reliable. In V2 a layer of solid copper was added underneath the aplifier and the filter circuit to negate some of the inteferance.</p>
+    <p>In the end in V2 the resistor responsible for high pass was plit into two resistors with a shortcut for the extra charge to the GRD and a layer of copper was added under the main amp and filter circuit to negate most inteferance that wasnt covered by the filters and reference.<p>
     <div class="gallery">
-      <figure><img src="../images/emg-board-v1.jpg" alt="[describe: EMG board V1]"><figcaption>V1</figcaption></figure>
-      <figure><img src="../images/emg-board-v2.jpg" alt="[describe: EMG board V2]"><figcaption>V2</figcaption></figure>
+      <figure><img src="../images/emg/emg-board-v1.jpg"><figcaption>V1</figcaption></figure>
+      <figure><img src="../images/emg/emg-board-v2.jpg"><figcaption>V2</figcaption></figure>
     </div>
 
     <h2>What I learned</h2>
-    <p>[1-2 sentences: for example, building something inexpensive and reliable rather than just theoretically correct.]</p>
+    <p>One of the main things i had to learn is signal manipulation with filters and finding an amp that can do some of the filtering themself not a lot but it made the signal more reliable.<br>
+      I also ended up lerning how to make an analog circuit and what ticks it off and what can intefer with the signal.</p>
 
     <footer>&copy; Ilya Shilov</footer>
   </div>
