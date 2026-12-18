@@ -31,9 +31,9 @@
     <p>I designed and built a dual-channel analog EMG acquisition and amplification circuit from scratch in Altium Designer, including filtering and adjustable gain stages.<br>
       The circuit was designed to read muscle activation from two groups of muscle which are biceps and triceps for redundancy but it was capable to produce a reliable signal for the prosthetic with a single channel.<br>
       The circuit ened up only requiering 0.3W to run at peak use and was able to read signal as low as 15mV. It was limited to only reading the signal between 100Hz and 400Hz, this was selected to read the strongest signals and to eliminate most of the noise that gets captured through electrical signal of skin movement.</p>
-    <div class="gallery1">
-      <figure><img src="images/emg/emg-board-v1.jpg" alt="EMG board V1" width="500"><figcaption>V1 Final Board Post Modifications</figcaption></figure>
-      </figure><img src="images/emg/emg-board-v1-signal.jpg" alt="EMG board V1 signal" width="500"><figcaption>Testing Signal of V1 Modified</figcaption></figure>
+    <div class="gallery">
+      <figure><img src="images/emg/emg-board-v1.jpg" alt="EMG board V1" width="600"><figcaption>V1 Final Board Post Modifications</figcaption></figure>
+      </figure><img src="images/emg/emg-board-v1-signal.jpg" alt="EMG board V1 signal" width="600"><figcaption>Testing Signal of V1 Modified</figcaption></figure>
     </div>
       
     <h2>What went wrong, and how I fixed it</h2>
@@ -41,7 +41,7 @@
       The signal would consistantly show normaly for a short period of time, but a short period of time would pass and the amplifier would clip uncontrolably. After checking every part of the circuit came to be that the high pass filters was getting overloaded. This was resolved by giving that charge somewhere else to go but to overload the filter.<br>
       The signal was cleaner and easier to read but still had a few peaks that showed that the signal wasnt always reliable. In V2 a layer of solid copper was added underneath the aplifier and the filter circuit to negate some of the inteferance.</p>
     <p>In the end in V2 the resistor responsible for high pass was plit into two resistors with a shortcut for the extra charge to the GRD and a layer of copper was added under the main amp and filter circuit to negate most inteferance that wasnt covered by the filters and reference.<p>
-    <div class="gallery2">
+    <div class="gallery">
       <figure><img src="images/emg/emg-board-v1.PNG" alt="EMG board V1" width="600"><figcaption>V1 Schematic</figcaption></figure>
       <figure><img src="images/emg/emg-board-v2.PNG" alt="EMG board V2" width="600"><figcaption>V2 Schematic</figcaption></figure>
     </div>
